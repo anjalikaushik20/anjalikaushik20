@@ -8,7 +8,7 @@ I work on **robot learning** and on **making large models run faster**. I'm a co
 
 **Dual-arm assembly with LLM-written robot programs** (master's thesis). A large language model writes the programs that let two robot arms put together interlocking parts, and improves them from simulator feedback. More clips are on [my website](https://anjalikaushik20.github.io/#research).
 
-<img src="https://anjalikaushik20.github.io/assets/images/Projects/assembly/burr-puzzle.gif" width="480" alt="Two simulated robot arms assembling a six-piece burr puzzle">
+<img src="assets/burr-puzzle.gif" width="480" alt="Two simulated robot arms assembling a six-piece burr puzzle">
 
 **Language models as policy optimizers.** A study of how well large language models can improve control policies on reinforcement learning tasks.
 
