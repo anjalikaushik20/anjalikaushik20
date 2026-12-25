@@ -23,7 +23,7 @@ Both projects are unpublished, so their code is private for now.
 
 | Project | What it is |
 |---|---|
-| [FlashAttention for Llama](https://github.com/anjalikaushik20/FlashAttention-llama) | A hand-written Triton attention kernel, about 4x faster than a naive baseline |
+| [FlashAttention for Llama](https://github.com/anjalikaushik20/FlashAttention-llama) | A hand-written Triton attention kernel for faster Llama inference |
 | [OpenArm 2.0](https://github.com/anjalikaushik20/OpenArm-2.0) | Robot data pipeline from audit to fine-tuning OpenVLA-7B |
 | [Perf-Analyze](https://huggingface.co/spaces/anjali209/Perf-Analyze) | Live tool that turns LLM inference benchmarks into decisions |
 | [Door Robot](https://github.com/anjalikaushik20/door-robot) | TD3 from scratch, training a Panda arm to open a door |
