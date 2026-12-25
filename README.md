@@ -1,6 +1,6 @@
 # Anjali Kaushik
 
-I work on **robot learning** and on **making large models run faster**. I'm a computer science master's student at Arizona State University (graduating January 2027) and a graduate researcher at RISE Labs. Before that I was an analytics engineer at Shell.
+I work on **robot learning** and on **making large models run faster**. I'm a computer science master's student at Arizona State University (graduating January 2027) and a graduate researcher at IRL and RISE Labs. Before that I was an analytics engineer at Shell.
 
 [Portfolio](https://anjalikaushik20.github.io/) · [Resume](https://anjalikaushik20.github.io/Resume/Resume_Anjali_Kaushik_Research_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/anjali-kaushik-87312a17b/) · [Google Scholar](https://scholar.google.com/citations?user=gRQFIEgAAAAJ) · [Hugging Face](https://huggingface.co/anjali209) · [Email](mailto:anjali.kaushik.209@gmail.com)
 
