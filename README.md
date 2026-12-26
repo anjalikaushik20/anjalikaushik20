@@ -27,7 +27,7 @@ Both projects are unpublished, so their code is private for now.
 | [OpenArm 2.0](https://github.com/anjalikaushik20/OpenArm-2.0) | Robot data pipeline from audit to fine-tuning OpenVLA-7B |
 | [Perf-Analyze](https://huggingface.co/spaces/anjali209/Perf-Analyze) | Live tool that turns LLM inference benchmarks into decisions |
 | [Door Robot](https://github.com/anjalikaushik20/door-robot) | TD3 from scratch, training a Panda arm to open a door |
-| [Sim-to-decision](https://github.com/anjalikaushik20/sim-dec-mdn-llm) | Learned simulator plus an LLM decision maker for supply chains |
+| [Sim-to-decision](https://github.com/anjalikaushik20/sim-dec-mdn-llm) | Learned supply-chain simulator (mixture density network) used to train a model that picks shipping modes |
 
 ## Tools I use
 
