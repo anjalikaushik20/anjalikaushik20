@@ -6,7 +6,7 @@ I work on **robot learning** and on **making large models run faster**. I'm a co
 
 ## Current research
 
-**Dual-arm assembly with LLM-written robot programs** (master's thesis). A large language model writes the programs that let two robot arms put together interlocking parts, and improves them from simulator feedback. More clips are on [my website](https://anjalikaushik20.github.io/#research).
+**Dual-arm assembly with LLM-written robot programs** (master's thesis, advised by Dr. Heni Ben Amor and Dr. Wenlong Zhang). A large language model writes the programs that let two robot arms put together interlocking parts, and improves them from simulator feedback. More clips are on [my website](https://anjalikaushik20.github.io/#research).
 
 <img src="assets/burr-puzzle.gif" width="480" alt="Two simulated robot arms assembling a six-piece burr puzzle">
 
@@ -23,7 +23,7 @@ Both projects are unpublished, so their code is private for now.
 
 | Project | What it is |
 |---|---|
-| [FlashAttention for Llama](https://github.com/anjalikaushik20/FlashAttention-llama) | A hand-written Triton attention kernel for faster Llama inference |
+| [FlashAttention for Llama](https://github.com/anjalikaushik20/FlashAttention-llama) | A hand-written Triton attention kernel for faster Llama inference, with Pratyush Kerhalkar |
 | [OpenArm 2.0](https://github.com/anjalikaushik20/OpenArm-2.0) | Robot data pipeline from audit to fine-tuning OpenVLA-7B |
 | [Perf-Analyze](https://huggingface.co/spaces/anjali209/Perf-Analyze) | Live tool that turns LLM inference benchmarks into decisions |
 | [Door Robot](https://github.com/anjalikaushik20/door-robot) | TD3 from scratch, training a Panda arm to open a door |
